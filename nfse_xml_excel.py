@@ -24,8 +24,8 @@ import xml.etree.ElementTree as ET
 
 COLUMNS = [
     "Data e hora de emissao",
-    "Numero da nfse",
-    "Valor da nfse",
+    "Numero da NFS-e",
+    "Valor da NFS-e",
     "CNPJ do tomador",
     "Nome do tomador",
 ]
