@@ -63,32 +63,18 @@ Descrição dos scripts
   - Recomenda-se fornecer arquivos limpos (com pouco ruído) para melhores medidas de f0/jitter/shimmer.
 
 2) atualiza-ip-cloudflare.py
-- Objetivo
-  Atualiza registros DNS de zonas no Cloudflare com o IP público atual (IPv4 / IPv6) para múltiplas seções definidas em um arquivo de configuração INI.
 
-- Dependências
-  requests
-
-- Arquivo de configuração (cfg_atualiza-ip.ini)
-  O script espera um arquivo `cfg_atualiza-ip.ini` na pasta atual. Cada seção representa um host a ser atualizado. Exemplo de seção:
-  [meuservidor_ipv4]
-  zone_id = <ZONE_ID>
-  record_id = <RECORD_ID>
-  host_record = sub.exemplo.com
-  x_auth_email = seu-email@exemplo.com
-  x_auth_key = sua_chave_api_global
-
-  Observação: o script detecta se a seção termina com "ipv4" ou "ipv6" para obter o IP via serviços diferentes e setar o tipo de registro (A ou AAAA).
-
-- Uso
-  python atualiza-ip-cloudflare.py
-
-- Saída
-  Imprime a resposta JSON da API do Cloudflare para cada seção (status da atualização).
-
-- Observações / segurança
-  - Não inclua chaves sensíveis em repositórios públicos. Use variáveis de ambiente ou um arquivo de configuração protegido.
-  - Verifique permissões da chave Cloudflare (X-Auth-Key) e formatos de zone_id/record_id.
+> [!IMPORTANT]
+> Este projeto foi migrado para um repositório independente,
+> mantido pela RMB Informática.
+>
+> Novo repositório:
+> https://github.com/rmbinformatica/cloudflare-ddns
+>
+> A versão presente neste repositório é mantida apenas para
+> fins históricos e de compatibilidade.
+> Novas funcionalidades e correções serão disponibilizadas
+> exclusivamente no novo repositório.
 
 3) mesclar-pdf.py
 - Objetivo
