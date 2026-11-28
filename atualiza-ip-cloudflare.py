@@ -1,3 +1,12 @@
+# PROJECT MOVED
+#
+# This script is no longer maintained in this repository.
+# Its development continues as an independent open-source project:
+#
+# https://github.com/rmbinformatica/cloudflare-ddns
+#
+# This version is preserved for historical and compatibility purposes.
+
 import requests
 import json
 import configparser
